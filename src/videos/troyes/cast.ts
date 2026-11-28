@@ -294,6 +294,7 @@ const pulse = (f: number, f0: number, n = 10) => (f < f0 - 4 || f > f0 + n + 4 ?
 const crowd = (out: Stage, cam: CamInfo, id: number, f: number) => {
   SS.crowd.forEach((m, i) => {
     const p = srP(m), who = CROWDW[i];
+    if (id === 7 && Math.abs(m[0] - SS.doubter[0]) < 1.0 && m[1] > SS.doubter[1]) return; // nobody right behind the doubter in his shot
     let k = 0, expr: Expr = "smile", gape = 0;
     if (id === 4) k = Math.max(pulse(f, 640 + ((i * 7) % 12) * 4, 8), pulse(f, 600 + ((i * 5) % 12) * 3, 6) * (i % 3 === 0 ? 1 : 0));
     if (id === 6 && f >= HAMMER6) { expr = "shock"; gape = 0.6 * smooth((f - HAMMER6) / 6); }

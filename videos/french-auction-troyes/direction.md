@@ -111,7 +111,8 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
 | 0 | open | [-2.85, 2.3, 1.6] | [-2.85, 1.55, -4.6] | 46 | 0.08 | 0 | the hook: Maxime and the box low, the auctioneer behind him, the board on top: stacked for 9:16 |
-| 112 | glide 60 f | [-4.7, 1.3, -0.9] | [1.6, 0.98, -2.6] | 40 | 0.04 | 0 | low along the table: the tags flip down the row |
+| 112 | glide 22 f | [-3.5, 1.3, -1.35] | [-1.5, 1, -2.45] | 38 | 0 | 0 | low beside the table: the first tags flip |
+| 136 | glide 44 f | [1.2, 1.3, -1.3] | [3.6, 1, -2.25] | 38 | 0 | 0 | dolly along the table with the flips: every lot VENDU |
 
 - Kicks (7 f): f29 strength 0.6; f96 strength 0.8.
 - Physics & FX: the box: kinematic in his hands, a 1 cm lid hop on contact (analytic); tags: a 6 f flip about the bottom hinge plus a small settle.
@@ -159,7 +160,8 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 | 334 | open | [9.6, 2.2, 2] | [4, 2, 2] | 50 | 0 | 0 | outside looking in through the window |
 | 336 | glide 34 f | [4.3, 2, 2] | [-2.6, 1.3, -2.8] | 46 | 0 | 0 | in through the window, turning to Maxime |
 | 372 | glide 30 f | [-4.406, 1.367, 0.517] | [-2.997, 1.104, -2.971] | 44 | 0.06 | 0 | Maxime behind his lots, medium-wide; below the title |
-| 450 | glide 30 f | [-4.132, 1.449, 1.341] | [-3.046, 1.213, -3.015] | 40 | 0.06 | 0 | his two cards up, then the slap |
+| 450 | glide 26 f | [-3.861, 1.576, -0.02] | [-3.3, 1.463, -3.2] | 30 | 0.04 | 0 | close: a real Tortank in one hand, a real Serra Angel in the other |
+| 512 | glide 16 f | [-4.259, 1.478, 1.844] | [-3.047, 1.216, -3.015] | 36 | 0.04 | 0 | the slap on the playmat |
 
 - Kicks (7 f): f540 strength 0.4.
 - Physics & FX: the cards: kinematic in his hands; the slap lands flat at f540 and stays on the mat.
@@ -182,7 +184,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 560 | open | [-2.3, 1.75, -0.7] | [-2.3, 2.3, -5.6] | 48 | 0.05 | 0 | locked frame: the auctioneer under the board |
+| 560 | open | [-2.3, 1.8, 0.3] | [-2.3, 2.05, -5.6] | 48 | 0.05 | 0 | locked frame: the auctioneer under the board |
 | 612 | cut | [0, 1.95, -2.2] | [0, 1.2, 4] | 58 | 0.05 | 0 | cut to the crowd from the stage: the paddles going up, the back board counting; it lands on the total |
 
 - Kicks (7 f): f598 strength 0.3; f746 strength 0.6.
@@ -206,9 +208,9 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 760 | open | [-1.5, 1.7, -0.4] | [-1.5, 1.5, -4.8] | 50 | 0.04 | 0 | the easel, the porter walking in, the auctioneer |
+| 760 | open | [-1.8, 1.75, 0.3] | [-1.8, 1.55, -4.8] | 52 | 0.04 | 0 | the easel, the porter walking in, the auctioneer |
 | 800 | glide 30 f | [-1.56, 1.62, -4] | [-1.6, 1.6, -4.5] | 30 | 0.06 | 0 | the Dracaufeu, big and sharp |
-| 892 | glide 32 f | [-1.8, 1.7, -0.3] | [-1.8, 2.2, -5.6] | 50 | 0.04 | 0 | the easel under the board: ESTIMATION |
+| 892 | glide 32 f | [-1.9, 1.75, 0.6] | [-1.9, 2.1, -5.6] | 52 | 0.04 | 0 | the easel under the board: ESTIMATION |
 
 - Kicks (7 f): f779 strength 0.3.
 - Physics & FX: none.
@@ -345,9 +347,9 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 1452 | open | [-0, 0.97, 3.434] | [-0, 0.558, -0.483] | 44 | 0.05 | 0 | the two kids and the plate |
-| 1512 | glide 20 f | [0.05, 0.85, 0.67] | [0, 0.7, 0.05] | 34 | 0.08 | 0 | the cake: unchanged; the flag climbing |
-| 1552 | glide 18 f | [-0, 0.97, 3.434] | [-0, 0.558, -0.483] | 44 | 0.05 | 0 | back wide for the last tug |
+| 1452 | open | [0, 1.292, 3.948] | [0, 0.7, -0.263] | 40 | 0.05 | 0 | the two kids at the counter, the plate between their hands |
+| 1512 | glide 20 f | [0.08, 0.87, 0.71] | [0.03, 0.74, 0.05] | 34 | 0.08 | 0 | the cake: unchanged; the flag climbing |
+| 1552 | glide 18 f | [0, 1.292, 3.948] | [0, 0.7, -0.263] | 40 | 0.05 | 0 | back for the last tug |
 
 - Kicks (7 f): f1490 strength 0.3; f1530 strength 0.3; f1566 strength 0.3.
 - Physics & FX: the plate slides kinematically on the counter (ease in/out 8 f); the cake rides on it.
@@ -370,7 +372,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
 | 1610 | open | [9.985, 1.048, -1.231] | [6.807, 0.855, -3.066] | 44 | 0.05 | 0 | the auctioneer and the notice board |
-| 1700 | glide 56 f | [15.481, 1.392, 3.933] | [6.24, 2.892, -1.402] | 50 | 0.03 | 0 | crane up the facade: the lettering, the roofs, the golden sky |
+| 1700 | glide 56 f | [15, 2.3, 8.6] | [6.4, 3.9, 1.6] | 50 | 0.03 | 0 | crane up the facade: the lettering, the roofs, the golden sky |
 
 - Kicks (7 f): f1650 strength 0.3.
 - Physics & FX: none.
