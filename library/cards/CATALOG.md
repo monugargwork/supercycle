@@ -26,6 +26,9 @@ Every real TCG scan we have fetched, stored once. Look here first (`python3 scri
 | venusaur | Base Set Venusaur 15 | base1 | 15 | https://images.pokemontcg.io/base1/15_hires.png | attic, fanatics, monaco, tcgplayer, goldenrod |
 | vulpix | Base Set Vulpix 68 | base1 | 68 | https://images.pokemontcg.io/base1/68.png | attic, fanatics |
 | zard_base | Base Set Charizard 4 | base1 | 4 | https://images.pokemontcg.io/base1/4_hires.png | attic, mudkip (as zard), fanatics, monaco, lucas, tcgplayer, gengar, goldenrod, chicago |
+| dracaufeu | Set de Base (FR) Dracaufeu 4/102 (French Base Set Charizard) | base1-fr | 4 | https://assets.tcgdex.net/fr/base/base1/4/high.png |  |
+| florizarre | Set de Base (FR) Florizarre 15/102 (Venusaur) | base1-fr | 15 | https://assets.tcgdex.net/fr/base/base1/15/high.png |  |
+| tortank | Set de Base (FR) Tortank 2/102 (Blastoise) | base1-fr | 2 | https://assets.tcgdex.net/fr/base/base1/2/high.png |  |
 | eevee | Jungle Eevee 51 | base2 | 51 | https://images.pokemontcg.io/base2/51.png | attic, fanatics, caterpie, mesa |
 | jg_scyther | Jungle Scyther 10 | base2 | 10 | https://images.pokemontcg.io/base2/10_hires.png | lucas |
 | jigglypuff | Jungle Jigglypuff 54 | base2 | 54 | https://images.pokemontcg.io/base2/54.png | attic, fanatics, mesa |
