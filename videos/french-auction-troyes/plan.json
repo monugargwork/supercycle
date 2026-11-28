@@ -20,8 +20,8 @@
   },
   {
    "f": 1196,
-   "out": 1232,
-   "text": "x4",
+   "out": 1220,
+   "text": "X4",
    "style": 3,
    "from": "top"
   }
@@ -159,7 +159,7 @@
    -2.6
   ],
   "rail_z": 0.6,
-  "aisle": 0.7,
+  "aisle": 0.0,
   "win": [
    -1.5,
    2.0,
@@ -187,24 +187,24 @@
    -4.8
   ],
   "rivalA": [
-   -1.15,
-   1.3
-  ],
-  "rivalB": [
-   1.15,
-   1.3
-  ],
-  "faceA": [
    -0.75,
    1.3
   ],
-  "faceB": [
+  "rivalB": [
    0.75,
+   1.3
+  ],
+  "faceA": [
+   -0.62,
+   1.3
+  ],
+  "faceB": [
+   0.62,
    1.3
   ],
   "doubter": [
    0.0,
-   3.9
+   1.75
   ],
   "max2": [
    -0.2,
@@ -212,52 +212,56 @@
   ],
   "crowd": [
    [
-    -3.4,
-    1.4
-   ],
-   [
-    -2.3,
-    1.3
-   ],
-   [
-    2.3,
+    -2.25,
     1.35
    ],
    [
-    3.4,
-    1.45
+    -1.5,
+    1.3
    ],
    [
-    -3.9,
-    2.45
+    1.5,
+    1.3
    ],
    [
-    -2.8,
-    2.5
+    2.25,
+    1.35
    ],
    [
-    -1.6,
-    2.4
+    -2.6,
+    2.15
    ],
    [
-    1.6,
-    2.45
+    -1.85,
+    2.2
    ],
    [
-    2.8,
-    2.4
+    -1.1,
+    2.15
    ],
    [
-    3.95,
-    2.5
+    -0.35,
+    2.2
    ],
    [
-    -2.2,
-    3.55
+    1.15,
+    2.15
    ],
    [
-    2.2,
-    3.5
+    1.9,
+    2.2
+   ],
+   [
+    2.65,
+    2.15
+   ],
+   [
+    -1.5,
+    3.0
+   ],
+   [
+    1.5,
+    3.0
    ]
   ]
  },
@@ -315,14 +319,14 @@
    -0.3,
    0.3
   ],
-  "top": 0.85,
+  "top": 0.62,
   "boy": [
    -0.42,
-   -0.62
+   -0.55
   ],
   "girl": [
    0.42,
-   -0.62
+   -0.55
   ],
   "plate": [
    0.0,
@@ -376,7 +380,7 @@
    "objects": [
     {
      "id": "room",
-     "build": "adapt:monaco saleroom: cream panelled walls with a white dado and gold mouldings, warm herringbone parquet, a red runner carpet down the aisle, a white coffered ceiling with two gold chandeliers; three tall white-framed windows in the x 6 wall (street and blue sky beyond); a double door in the x -6 wall (two oak leaves hinged at z 2.0 and 3.8, they swing in at S09); framed paintings and two potted palms; NO chairs anywhere",
+     "build": "adapt:monaco saleroom: cream panelled walls with a white dado and gold mouldings, warm herringbone parquet, a red runner carpet along the back, a white coffered ceiling with two gold chandeliers; three tall white-framed windows in the x 6 wall (street and blue sky beyond); a double door in the x -6 wall (two oak leaves hinged at z 2.0 and 3.8, they swing in at S09); framed paintings and two potted palms; NO chairs anywhere",
      "pos": [
       0,
       2.25,
@@ -502,7 +506,7 @@
     },
     {
      "id": "rail",
-     "build": "new: a brass rope rail at z 0.6: brass posts 0.95 m every 1.3 m on x -4.6..-0.7 and 0.7..4.6, red velvet ropes sagging between them (the aisle open at x -0.7..0.7)",
+     "build": "new: a brass rope rail at z 0.6: brass posts 0.95 m every 1.3 m across x -4.6..4.6, red velvet ropes sagging between them",
      "pos": [
       0,
       0.5,
@@ -537,16 +541,16 @@
      -4.8
     ],
     "rivalA": [
-     -1.15,
+     -0.75,
      1.3
     ],
     "rivalB": [
-     1.15,
+     0.75,
      1.3
     ],
     "doubter": [
      0.0,
-     3.9
+     1.75
     ]
    }
   },
@@ -661,7 +665,7 @@
      "build": "new: a round white plate 22 cm with a blue rim, on it the last slice of strawberry cake (a 12 cm wedge: two sponge layers, cream, a strawberry on top) and a toothpick flag stuck in it (a paper pennant 6 x 4 cm, its price redrawn: 1 EUR, 2 EUR, 5 EUR, 10 EUR); an empty cake stand behind it with crumbs",
      "pos": [
       0.0,
-      0.87,
+      0.64,
       0.05
      ],
      "size": [
@@ -674,11 +678,11 @@
    "marks": {
     "boy": [
      -0.42,
-     -0.62
+     -0.55
     ],
     "girl": [
      0.42,
-     -0.62
+     -0.55
     ]
    }
   },
@@ -899,7 +903,7 @@
   },
   "crowd": {
    "look": [
-    "twelve bidders in bright jackets: teal, coral, green, sky blue, yellow, pink, orange, purple-free"
+    "fourteen bidders in bright jackets: teal, coral, green, sky blue, yellow, pink, orange, purple-free"
    ],
    "items": [
     "numbered paddles"
@@ -939,16 +943,16 @@
     {
      "f": 0,
      "pos": [
-      -2.75,
-      1.7,
-      0.35
+      -2.85,
+      2.3,
+      1.6
      ],
      "look": [
-      -2.75,
-      1.85,
+      -2.85,
+      1.55,
       -4.6
      ],
-     "fov": 52,
+     "fov": 46,
      "roll": 0,
      "push": 0.0008,
      "blur": 0,
@@ -1367,15 +1371,15 @@
      "f": 612,
      "pos": [
       0.0,
-      2.1,
-      -4.3
+      1.95,
+      -2.2
      ],
      "look": [
       0.0,
-      2.0,
+      1.2,
       4.0
      ],
-     "fov": 54,
+     "fov": 58,
      "roll": 0,
      "push": 0.0005,
      "blur": 0,
@@ -1407,8 +1411,8 @@
     {
      "who": "crowd",
      "at": [
-      -3.4,
-      1.4
+      -2.25,
+      1.35
      ],
      "view": "front",
      "pose": "all twelve at the crowd marks: paddles up and down in turn f640-690",
@@ -1488,13 +1492,13 @@
     {
      "f": 760,
      "pos": [
-      -1.2,
-      1.6,
-      -0.6
+      -1.5,
+      1.7,
+      -0.4
      ],
      "look": [
-      -1.2,
-      1.45,
+      -1.5,
+      1.5,
       -4.8
      ],
      "fov": 50,
@@ -1525,13 +1529,13 @@
     {
      "f": 892,
      "pos": [
-      -2.0,
+      -1.8,
       1.7,
-      -0.5
+      -0.3
      ],
      "look": [
-      -2.0,
-      2.25,
+      -1.8,
+      2.2,
       -5.6
      ],
      "fov": 50,
@@ -1643,21 +1647,21 @@
      "f": 990,
      "pos": [
       0.0,
-      2.1,
-      -4.3
+      1.95,
+      -2.3
      ],
      "look": [
       0.0,
-      1.55,
+      0.95,
       4.0
      ],
-     "fov": 54,
+     "fov": 58,
      "roll": 0,
-     "push": 0.0008,
+     "push": 0.0006,
      "blur": 0,
      "why": "the duel and the board, from the stage",
      "punch": [
-      0.004,
+      0.003,
       12
      ]
     }
@@ -1672,7 +1676,7 @@
     {
      "who": "rivalA",
      "at": [
-      -1.15,
+      -0.75,
       1.3
      ],
      "view": "front",
@@ -1682,7 +1686,7 @@
     {
      "who": "rivalB",
      "at": [
-      1.15,
+      0.75,
       1.3
      ],
      "view": "front",
@@ -1692,8 +1696,8 @@
     {
      "who": "crowd",
      "at": [
-      -3.4,
-      1.4
+      -2.25,
+      1.35
      ],
      "view": "front",
      "pose": "all twelve at the crowd marks: watching; shock f1069",
@@ -1704,7 +1708,7 @@
     {
      "n": "rivalA head",
      "p": [
-      -1.15,
+      -0.75,
       1.78,
       1.3
      ],
@@ -1716,7 +1720,7 @@
     {
      "n": "rivalB head",
      "p": [
-      1.15,
+      0.75,
       1.78,
       1.3
      ],
@@ -1740,7 +1744,7 @@
     {
      "n": "rivalA feet",
      "p": [
-      -1.15,
+      -0.75,
       0.02,
       1.3
      ],
@@ -1752,7 +1756,7 @@
     {
      "n": "rivalB feet",
      "p": [
-      1.15,
+      0.75,
       0.02,
       1.3
      ],
@@ -1796,13 +1800,13 @@
      "f": 1080,
      "pos": [
       0.0,
-      1.55,
-      0.0
+      1.5,
+      -1.5
      ],
      "look": [
       0.0,
-      1.05,
-      3.9
+      0.85,
+      1.75
      ],
      "fov": 40,
      "roll": 0,
@@ -1822,7 +1826,7 @@
      "who": "doubter",
      "at": [
       0.0,
-      3.9
+      1.75
      ],
      "view": "front",
      "pose": "lifts the sheet f1080-1095, waggles f1112-1130",
@@ -1835,7 +1839,7 @@
      "p": [
       0.0,
       1.78,
-      3.9
+      1.75
      ],
      "f": [
       1080,
@@ -1847,7 +1851,7 @@
      "p": [
       0.0,
       0.02,
-      3.9
+      1.75
      ],
      "f": [
       1080,
@@ -1993,29 +1997,29 @@
    },
    "build": "the empty room (no crowd, the lots out, tags white), the expert with his loupe, the doors.",
    "blocking": "Expert at expert beside the easel, front view, the loupe in his right hand at the card.",
-   "action": "f1240-1290 the loupe held to the card, he squints; f1296-1312 shrug (both arms up, palms out, 'lời đoán' f1301); f1305-1335 the lens turns to the doors in the x -6 wall; f1318-1330 both leaves swing in ('vào phòng' f1322), sunlight from the hall.",
+   "action": "f1240-1290 the loupe held to the card, he squints; f1296-1312 shrug (both arms up, palms out, 'lời đoán' f1301); f1305-1335 the lens turns to the doors in the x -6 wall; f1320-1334 both leaves swing in ('vào phòng' f1322), sunlight from the hall.",
    "acting": "Expert: serious squint, then a 'who knows' shrug.",
    "cams": [
     {
      "f": 1235,
      "pos": [
-      -2.63,
-      1.28,
-      -2.131
+      -0.75,
+      1.75,
+      -1.4
      ],
      "look": [
-      -1.262,
-      1.127,
-      -4.705
+      -1.35,
+      1.5,
+      -4.7
      ],
-     "fov": 42,
+     "fov": 48,
      "roll": 0,
-     "push": 0.0006,
+     "push": 0.0005,
      "blur": 0,
      "why": "the expert and the card, before the sale"
     },
     {
-     "f": 1298,
+     "f": 1290,
      "pos": [
       1.2,
       1.7,
@@ -2031,7 +2035,7 @@
      "push": 0.0006,
      "blur": 0,
      "why": "turn to the doors as they open",
-     "glide": 40
+     "glide": 30
     }
    ],
    "kicks": [],
@@ -2110,17 +2114,17 @@
      "f": 1340,
      "pos": [
       0.0,
-      1.9,
-      -3.6
+      1.85,
+      -2.4
      ],
      "look": [
       0.0,
-      1.35,
+      0.95,
       4.0
      ],
-     "fov": 52,
+     "fov": 56,
      "roll": 0,
-     "push": 0.0008,
+     "push": 0.0006,
      "blur": 0,
      "why": "the duel in profile under the board, from the stage",
      "glide": 28
@@ -2136,7 +2140,7 @@
     {
      "who": "rivalA",
      "at": [
-      -0.75,
+      -0.62,
       1.3
      ],
      "view": "side +x",
@@ -2146,7 +2150,7 @@
     {
      "who": "rivalB",
      "at": [
-      0.75,
+      0.62,
       1.3
      ],
      "view": "side -x",
@@ -2158,7 +2162,7 @@
     {
      "n": "rivalA head",
      "p": [
-      -0.75,
+      -0.62,
       1.78,
       1.3
      ],
@@ -2170,7 +2174,7 @@
     {
      "n": "rivalB head",
      "p": [
-      0.75,
+      0.62,
       1.78,
       1.3
      ],
@@ -2194,7 +2198,7 @@
     {
      "n": "rivalA feet",
      "p": [
-      -0.75,
+      -0.62,
       0.02,
       1.3
      ],
@@ -2206,7 +2210,7 @@
     {
      "n": "rivalB feet",
      "p": [
-      0.75,
+      0.62,
       0.02,
       1.3
      ],
@@ -2253,12 +2257,12 @@
      "pos": [
       -0.0,
       0.97,
-      3.364
+      3.434
      ],
      "look": [
       -0.0,
-      0.559,
-      -0.546
+      0.558,
+      -0.483
      ],
      "fov": 44,
      "roll": 0,
@@ -2270,12 +2274,12 @@
      "f": 1512,
      "pos": [
       0.05,
-      1.08,
+      0.85,
       0.67
      ],
      "look": [
       0.0,
-      0.93,
+      0.7,
       0.05
      ],
      "fov": 34,
@@ -2290,12 +2294,12 @@
      "pos": [
       -0.0,
       0.97,
-      3.364
+      3.434
      ],
      "look": [
       -0.0,
-      0.559,
-      -0.546
+      0.558,
+      -0.483
      ],
      "fov": 44,
      "roll": 0,
@@ -2324,7 +2328,7 @@
      "who": "boy",
      "at": [
       -0.42,
-      -0.62
+      -0.55
      ],
      "view": "front",
      "pose": "hand on the rim, pulls f1490 and f1566",
@@ -2334,7 +2338,7 @@
      "who": "girl",
      "at": [
       0.42,
-      -0.62
+      -0.55
      ],
      "view": "front",
      "pose": "hand on the rim, pulls f1530",
@@ -2347,7 +2351,7 @@
      "p": [
       -0.42,
       1.32,
-      -0.62
+      -0.55
      ],
      "f": [
       1452,
@@ -2359,7 +2363,7 @@
      "p": [
       0.42,
       1.32,
-      -0.62
+      -0.55
      ],
      "f": [
       1452,
@@ -2370,7 +2374,7 @@
      "n": "cake",
      "p": [
       0.0,
-      0.88,
+      0.65,
       0.05
      ],
      "f": [
@@ -2383,7 +2387,7 @@
      "p": [
       -0.42,
       0.02,
-      -0.62
+      -0.55
      ],
      "f": [
       1452,
@@ -2395,7 +2399,7 @@
      "p": [
       0.42,
       0.02,
-      -0.62
+      -0.55
      ],
      "f": [
       1452,
@@ -2691,16 +2695,16 @@
     {
      "f": 1945,
      "pos": [
-      -2.842,
-      1.049,
-      -0.067
+      -2.95,
+      1.8,
+      -0.7
      ],
      "look": [
-      -3.158,
-      0.838,
-      -3.073
+      -3.3,
+      1.2,
+      -3.0
      ],
-     "fov": 40,
+     "fov": 44,
      "roll": 0,
      "push": 0.0008,
      "blur": 0,
@@ -2736,19 +2740,8 @@
      "f": [
       1945,
       2009
-     ]
-    },
-    {
-     "n": "maxime feet",
-     "p": [
-      -3.3,
-      0.02,
-      -3.3
      ],
-     "f": [
-      1945,
-      2009
-     ]
+     "nofeet": true
     }
    ],
    "physics": "the lid: kinematic.",

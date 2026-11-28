@@ -20,15 +20,15 @@ Every real TCG scan we have fetched, stored once. Look here first (`python3 scri
 | magikarp | Base Set Magikarp 35 | base1 | 35 | https://images.pokemontcg.io/base1/35.png | attic, mesa |
 | mewtwo | Base Set Mewtwo 10 | base1 | 10 | https://images.pokemontcg.io/base1/10_hires.png | attic, fanatics, gengar, chicago |
 | onix | Base Set Onix 56 | base1 | 56 | https://images.pokemontcg.io/base1/56.png | attic, fanatics |
-| pikachu | Base Set Pikachu 58 | base1 | 58 | https://images.pokemontcg.io/base1/58.png | attic, fanatics, lucas, tcgplayer, gengar, goldenrod, caterpie, chicago |
+| pikachu | Base Set Pikachu 58 | base1 | 58 | https://images.pokemontcg.io/base1/58.png | attic, fanatics, lucas, tcgplayer, gengar, goldenrod, caterpie, chicago, troyes |
 | ponyta | Base Set Ponyta 60 | base1 | 60 | https://images.pokemontcg.io/base1/60.png | attic |
 | squirtle | Base Set Squirtle 63 | base1 | 63 | https://images.pokemontcg.io/base1/63.png | attic, fanatics, caterpie, mesa |
 | venusaur | Base Set Venusaur 15 | base1 | 15 | https://images.pokemontcg.io/base1/15_hires.png | attic, fanatics, monaco, tcgplayer, goldenrod |
 | vulpix | Base Set Vulpix 68 | base1 | 68 | https://images.pokemontcg.io/base1/68.png | attic, fanatics |
-| zard_base | Base Set Charizard 4 | base1 | 4 | https://images.pokemontcg.io/base1/4_hires.png | attic, mudkip (as zard), fanatics, monaco, lucas, tcgplayer, gengar, goldenrod, chicago |
-| dracaufeu | Set de Base (FR) Dracaufeu 4/102 (French Base Set Charizard) | base1-fr | 4 | https://assets.tcgdex.net/fr/base/base1/4/high.png |  |
-| florizarre | Set de Base (FR) Florizarre 15/102 (Venusaur) | base1-fr | 15 | https://assets.tcgdex.net/fr/base/base1/15/high.png |  |
-| tortank | Set de Base (FR) Tortank 2/102 (Blastoise) | base1-fr | 2 | https://assets.tcgdex.net/fr/base/base1/2/high.png |  |
+| zard_base | Base Set Charizard 4 | base1 | 4 | https://images.pokemontcg.io/base1/4_hires.png | attic, mudkip (as zard), fanatics, monaco, lucas, tcgplayer, gengar, goldenrod, chicago, troyes |
+| dracaufeu | Set de Base (FR) Dracaufeu 4/102 (French Base Set Charizard) | base1-fr | 4 | https://assets.tcgdex.net/fr/base/base1/4/high.png | troyes |
+| florizarre | Set de Base (FR) Florizarre 15/102 (Venusaur) | base1-fr | 15 | https://assets.tcgdex.net/fr/base/base1/15/high.png | troyes |
+| tortank | Set de Base (FR) Tortank 2/102 (Blastoise) | base1-fr | 2 | https://assets.tcgdex.net/fr/base/base1/2/high.png | troyes |
 | eevee | Jungle Eevee 51 | base2 | 51 | https://images.pokemontcg.io/base2/51.png | attic, fanatics, caterpie, mesa |
 | jg_scyther | Jungle Scyther 10 | base2 | 10 | https://images.pokemontcg.io/base2/10_hires.png | lucas |
 | jigglypuff | Jungle Jigglypuff 54 | base2 | 54 | https://images.pokemontcg.io/base2/54.png | attic, fanatics, mesa |
@@ -71,10 +71,10 @@ Every real TCG scan we have fetched, stored once. Look here first (`python3 scri
 | chocobo_gold | MTG Final Fantasy Traveling Chocobo (Golden Chocobo, serialized /77) | fin | 551f | https://cards.scryfall.io/png/front/6/c/6ce8744a-ede3-4662-968a-360eb6639f08.png?1783906436 | chocobo |
 | chocobo_plain | MTG Final Fantasy Traveling Chocobo (regular) | fin | 210 | https://cards.scryfall.io/png/front/2/4/2462df62-fc35-47ed-9571-40452074dc6d.png?1783906576 | chocobo |
 | pika_trophy | 1997 No.1 Trainer, Official Tournament (trophy Pikachu) | jp-promo | U011 | https://cdn6966.templcdn.com/wp-content/uploads/2021/03/JP_U011Unnumbered.jpg | mudkip |
-| mtg_bolt | Magic Alpha Lightning Bolt | mtg-lea | 161 | https://cards.scryfall.io/png/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.png?1783948684 | tcgplayer |
-| mtg_llanowar | Magic Alpha Llanowar Elves | mtg-lea | 210 | https://cards.scryfall.io/png/front/d/4/d4f1cc9e-4f99-4c26-ac1b-8ef069fa8ceb.png?1783948674 | tcgplayer |
-| mtg_serra | Magic Alpha Serra Angel | mtg-lea | 39 | https://cards.scryfall.io/png/front/f/8/f8ac5006-91bd-4803-93da-f87cf196dd2f.png?1783948710 | tcgplayer |
-| mtg_solring | Magic Alpha Sol Ring | mtg-lea | 269 | https://cards.scryfall.io/png/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.png?1783948661 | tcgplayer |
+| mtg_bolt | Magic Alpha Lightning Bolt | mtg-lea | 161 | https://cards.scryfall.io/png/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.png?1783948684 | tcgplayer, troyes |
+| mtg_llanowar | Magic Alpha Llanowar Elves | mtg-lea | 210 | https://cards.scryfall.io/png/front/d/4/d4f1cc9e-4f99-4c26-ac1b-8ef069fa8ceb.png?1783948674 | tcgplayer, troyes |
+| mtg_serra | Magic Alpha Serra Angel | mtg-lea | 39 | https://cards.scryfall.io/png/front/f/8/f8ac5006-91bd-4803-93da-f87cf196dd2f.png?1783948710 | tcgplayer, troyes |
+| mtg_solring | Magic Alpha Sol Ring | mtg-lea | 269 | https://cards.scryfall.io/png/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.png?1783948661 | tcgplayer, troyes |
 | chikorita | Neo Genesis Chikorita 53 | neo1 | 53 | https://images.pokemontcg.io/neo1/53.png | attic, fanatics |
 | cyndaquil | Neo Genesis Cyndaquil 56 | neo1 | 56 | https://images.pokemontcg.io/neo1/56.png | attic, fanatics |
 | mantine | Neo Genesis Mantine 64 | neo1 | 64 | https://images.pokemontcg.io/neo1/64.png | attic, fanatics |

@@ -1,1 +1,10 @@
 Real card scans for the Troyes reel (from library/cards, see CATALOG.md).
+dracaufeu.png     Set de Base (FR) Dracaufeu 4/102 (French Base Set Charizard)https://assets.tcgdex.net/fr/base/base1/4/high.png
+tortank.png       Set de Base (FR) Tortank 2/102 (Blastoise)        https://assets.tcgdex.net/fr/base/base1/2/high.png
+florizarre.png    Set de Base (FR) Florizarre 15/102 (Venusaur)     https://assets.tcgdex.net/fr/base/base1/15/high.png
+zard_base.png     Base Set Charizard 4                              https://images.pokemontcg.io/base1/4_hires.png
+pikachu.png       Base Set Pikachu 58                               https://images.pokemontcg.io/base1/58.png
+mtg_serra.png     Magic Alpha Serra Angel                           https://cards.scryfall.io/png/front/f/8/f8ac5006-91bd-4803-93da-f87cf196dd2f.png?1783948710
+mtg_bolt.png      Magic Alpha Lightning Bolt                        https://cards.scryfall.io/png/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.png?1783948684
+mtg_solring.png   Magic Alpha Sol Ring                              https://cards.scryfall.io/png/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.png?1783948661
+mtg_llanowar.png  Magic Alpha Llanowar Elves                        https://cards.scryfall.io/png/front/d/4/d4f1cc9e-4f99-4c26-ac1b-8ef069fa8ceb.png?1783948674

@@ -23,18 +23,18 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 |---|---|---|
 | f221 | f292 | JUIN 2021 |
 | f388 | f452 | MAXIME, 33 |
-| f1196 | f1232 | x4 |
+| f1196 | f1220 | X4 |
 
 ## Sets
 
 ### saleroom
 - Origin in the shared world: [0, 0, 0]. Axes: the stage along the back wall z -6 faces +z; +x toward the street windows (x 6); the doors in the x -6 wall; the bidders stand behind the rail toward +z.
 - Light: day; sun az/el [-30, 45]. Open camera sides: +z (the crowd side) and the stage side for the crowd shots.
-- Marks [x, z]: auc [-2.8, -5.15]; max [-3.3, -3.3]; max2 [-0.2, -0.7]; porter [-1.1, -4.85]; expert [-1.05, -4.8]; rivalA [-1.15, 1.3]; rivalB [1.15, 1.3]; doubter [0, 3.9].
+- Marks [x, z]: auc [-2.8, -5.15]; max [-3.3, -3.3]; max2 [-0.2, -0.7]; porter [-1.1, -4.85]; expert [-1.05, -4.8]; rivalA [-0.75, 1.3]; rivalB [0.75, 1.3]; doubter [0, 1.75].
 
 | id | build | centre [x, y, z] | size [x, y, z] m |
 |---|---|---|---|
-| room | adapt:monaco saleroom: cream panelled walls with a white dado and gold mouldings, warm herringbone parquet, a red runner carpet down the aisle, a white coffered ceiling with two gold chandeliers; three tall white-framed windows in the x 6 wall (street and blue sky beyond); a double door in the x -6 wall (two oak leaves hinged at z 2.0 and 3.8, they swing in at S09); framed paintings and two potted palms; NO chairs anywhere | [0, 2.25, 1] | [12, 4.5, 14] |
+| room | adapt:monaco saleroom: cream panelled walls with a white dado and gold mouldings, warm herringbone parquet, a red runner carpet along the back, a white coffered ceiling with two gold chandeliers; three tall white-framed windows in the x 6 wall (street and blue sky beyond); a double door in the x -6 wall (two oak leaves hinged at z 2.0 and 3.8, they swing in at S09); framed paintings and two potted palms; NO chairs anywhere | [0, 2.25, 1] | [12, 4.5, 14] |
 | stage | a low oak stage x -4.5..4.5, z -6..-3.8, 0.3 m, with a red skirt and a gold edge | [0, 0.15, -4.9] | [9, 0.3, 2.2] |
 | lectern | the auctioneer's lectern: dark oak box 0.8 x 0.5 m, top at 1.38, a gold plaque IVOIRE, a round gavel block on top; the gavel in his hand | [-2.8, 0.84, -4.72] | [0.8, 1.08, 0.5] |
 | easel | new: a brass table easel on a white plinth 0.4 x 0.4 m, 1.15 m tall (on the stage), its lip holding the Dracaufeu in a clear top-loader (7.6 x 10.2 cm, the REAL French Base Set scan); a brass plate under it: LOT 37 · DRACAUFEU (CHARIZARD) · ESTIMATION 2 500 - 3 000 EUR | [-1.6, 0.9, -4.55] | [0.4, 1.3, 0.4] |
@@ -43,7 +43,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 | table | new: the long lot table x -4.3..4.3, z -2.9..-2.3, top 0.95 (standing height): a white cloth to the floor; twelve lots along it (each a small acrylic stand holding a real card scan in a top-loader, leaning back 15 deg: Tortank, Florizarre, Charizard, Pikachu, Serra Angel, Lightning Bolt, Sol Ring, Llanowar Elves, repeating), and in front of each, standing on the table's front edge, a folding tag 16 x 9 cm: white LOT 1..12 on the front; its back is red VENDU and it flips forward over its bottom hinge | [0, 0.47, -2.6] | [8.6, 0.95, 0.6] |
 | box | new: Maxime's old shoebox 34 x 20 x 12 cm, faded blue cardboard with scuffed corners, a separate lid (its own object: it lifts off and shuts) with a white sticker hand-lettered in red crayon MAXIME 11 ANS; inside: two rows of cards; at the end a fat bank envelope on top | [-3.3, 1.01, -2.6] | [0.34, 0.12, 0.2] |
 | mat | new: a blue playmat 60 x 35 cm on the table at x -3.0 for his Magic card (S03) | [-2.75, 0.953, -2.6] | [0.6, 0.006, 0.35] |
-| rail | new: a brass rope rail at z 0.6: brass posts 0.95 m every 1.3 m on x -4.6..-0.7 and 0.7..4.6, red velvet ropes sagging between them (the aisle open at x -0.7..0.7) | [0, 0.5, 0.6] | [9.2, 0.95, 0.1] |
+| rail | new: a brass rope rail at z 0.6: brass posts 0.95 m every 1.3 m across x -4.6..4.6, red velvet ropes sagging between them | [0, 0.5, 0.6] | [9.2, 0.95, 0.1] |
 
 ### street
 - Origin in the shared world: [0, 0, 0]. Axes: the saleroom's frame: the Ivoire facade is the outside of its x 6 wall facing +x; the cobbled street runs along z at x 6.4..16; the houses opposite face -x.
@@ -59,13 +59,13 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 ### kitchen
 - Origin in the shared world: [300, 0, 0]. Axes: the kids stand behind the counter (z -0.62) facing +z, the plate on the counter in front of them between their hands; the window on the back wall.
 - Light: day; sun az/el [20, 40]. Open camera sides: +z.
-- Marks [x, z]: boy [-0.42, -0.62]; girl [0.42, -0.62].
+- Marks [x, z]: boy [-0.42, -0.55]; girl [0.42, -0.55].
 
 | id | build | centre [x, y, z] | size [x, y, z] m |
 |---|---|---|---|
 | kitchen | adapt:monaco kitchen: mint tiles to 1.2 m, cream walls, a window over the sink with blue sky and a lemon tree, open shelves with jars, a red kettle, a fridge with drawings on it, a checked floor | [0, 1.35, 0] | [6, 2.7, 7.5] |
 | counter | a white counter x -0.8..0.8, z -0.3..0.3, top 0.85 (the kids' chest height), a wooden top | [0, 0.42, 0] | [1.6, 0.85, 0.6] |
-| plate | new: a round white plate 22 cm with a blue rim, on it the last slice of strawberry cake (a 12 cm wedge: two sponge layers, cream, a strawberry on top) and a toothpick flag stuck in it (a paper pennant 6 x 4 cm, its price redrawn: 1 EUR, 2 EUR, 5 EUR, 10 EUR); an empty cake stand behind it with crumbs | [0, 0.87, 0.05] | [0.22, 0.03, 0.22] |
+| plate | new: a round white plate 22 cm with a blue rim, on it the last slice of strawberry cake (a 12 cm wedge: two sponge layers, cream, a strawberry on top) and a toothpick flag stuck in it (a paper pennant 6 x 4 cm, its price redrawn: 1 EUR, 2 EUR, 5 EUR, 10 EUR); an empty cake stand behind it with crumbs | [0, 0.64, 0.05] | [0.22, 0.03, 0.22] |
 
 ### bedroom
 - Origin in the shared world: [600, 0, 0]. Axes: the kid stands behind his standing desk facing +z; the window in the x 2.5 wall; posters on the back wall z -2.5.
@@ -91,7 +91,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - **doubter:** sky-blue shirt, red beret, white moustache. Items: a flat cardboard sheet. Views: front.
 - **boy:** orange tee, kid build. Items: none. Views: front.
 - **girl:** pink dress, pigtails, kid build. Items: none. Views: front.
-- **crowd:** twelve bidders in bright jackets: teal, coral, green, sky blue, yellow, pink, orange, purple-free. Items: numbered paddles. Views: front.
+- **crowd:** fourteen bidders in bright jackets: teal, coral, green, sky blue, yellow, pink, orange, purple-free. Items: numbered paddles. Views: front.
 
 ## Scenes
 
@@ -110,7 +110,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 0 | open | [-2.75, 1.7, 0.35] | [-2.75, 1.85, -4.6] | 52 | 0.08 | 0 | the hook: Maxime and the box low, the auctioneer behind him, the board on top: stacked for 9:16 |
+| 0 | open | [-2.85, 2.3, 1.6] | [-2.85, 1.55, -4.6] | 46 | 0.08 | 0 | the hook: Maxime and the box low, the auctioneer behind him, the board on top: stacked for 9:16 |
 | 112 | glide 60 f | [-4.7, 1.3, -0.9] | [1.6, 0.98, -2.6] | 40 | 0.04 | 0 | low along the table: the tags flip down the row |
 
 - Kicks (7 f): f29 strength 0.6; f96 strength 0.8.
@@ -175,7 +175,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - Build: the lectern, the auctioneer, the board (LOT counter), the crowd with paddles (from the stage).
 - Blocking: Auctioneer at auc, front view. Crowd at the crowd marks, front view (facing the stage), paddles down.
   - auctioneer at [-2.8, -5.15], front; gavel rhythm f565-640, strike f746; stern -> smile.
-  - crowd at [-3.4, 1.4], front; all twelve at the crowd marks: paddles up and down in turn f640-690; smile.
+  - crowd at [-2.25, 1.35], front; all twelve at the crowd marks: paddles up and down in turn f640-690; smile.
 - Action, against the words: f565-640 the gavel strikes on an accelerating rhythm (gaps 12 f -> 3 f), the counter reads LOT 1/94 -> 94/94, landing on 94 at f598 ('chín mươi tư') and holding; f612 cut to the crowd from the stage (the one cut inside a scene: a 180-degree turn can't glide cleanly): paddles pop up and down in turn ('đều có người mua' f656-681), the back board over them reads 94/94; f691-746 the same board climbs to TOTAL 85 000 EUR, landing f746 ('euro'); a final gavel crack f746 (heard).
 - Acting: Auctioneer: brisk, then a satisfied nod. Crowd: eager.
 - Camera keys:
@@ -183,7 +183,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
 | 560 | open | [-2.3, 1.75, -0.7] | [-2.3, 2.3, -5.6] | 48 | 0.05 | 0 | locked frame: the auctioneer under the board |
-| 612 | cut | [0, 2.1, -4.3] | [0, 2, 4] | 54 | 0.05 | 0 | cut to the crowd from the stage: the paddles going up, the back board counting; it lands on the total |
+| 612 | cut | [0, 1.95, -2.2] | [0, 1.2, 4] | 58 | 0.05 | 0 | cut to the crowd from the stage: the paddles going up, the back board counting; it lands on the total |
 
 - Kicks (7 f): f598 strength 0.3; f746 strength 0.6.
 - Physics & FX: none.
@@ -206,9 +206,9 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 760 | open | [-1.2, 1.6, -0.6] | [-1.2, 1.45, -4.8] | 50 | 0.04 | 0 | the easel, the porter walking in, the auctioneer |
+| 760 | open | [-1.5, 1.7, -0.4] | [-1.5, 1.5, -4.8] | 50 | 0.04 | 0 | the easel, the porter walking in, the auctioneer |
 | 800 | glide 30 f | [-1.56, 1.62, -4] | [-1.6, 1.6, -4.5] | 30 | 0.06 | 0 | the Dracaufeu, big and sharp |
-| 892 | glide 32 f | [-2, 1.7, -0.5] | [-2, 2.25, -5.6] | 50 | 0.04 | 0 | the easel under the board: ESTIMATION |
+| 892 | glide 32 f | [-1.8, 1.7, -0.3] | [-1.8, 2.2, -5.6] | 50 | 0.04 | 0 | the easel under the board: ESTIMATION |
 
 - Kicks (7 f): f779 strength 0.3.
 - Physics & FX: none.
@@ -223,16 +223,16 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - Set: saleroom. Light: day.
 - Build: the crowd and the two rivals (paddles 12 and 48), the back board.
 - Blocking: Rival A at rivalA, rival B at rivalB, front view (facing the stage); the crowd behind and beside them.
-  - rivalA at [-1.15, 1.3], front; paddle up f1000, f1024, f1046, f1062; stern.
-  - rivalB at [1.15, 1.3], front; paddle up f1012, f1036, f1055; stern.
-  - crowd at [-3.4, 1.4], front; all twelve at the crowd marks: watching; shock f1069; neutral -> shock.
+  - rivalA at [-0.75, 1.3], front; paddle up f1000, f1024, f1046, f1062; stern.
+  - rivalB at [0.75, 1.3], front; paddle up f1012, f1036, f1055; stern.
+  - crowd at [-2.25, 1.35], front; all twelve at the crowd marks: watching; shock f1069; neutral -> shock.
 - Action, against the words: f995-1064 the paddles alternate: A f1000, B f1012, A f1024, B f1036, A f1046, B f1055, A f1062 (each up 8 f, down); the board races 3 000 -> 11 904 EUR; f1069 ('bốn') the gavel crack is heard and the board flashes ADJUGE 11 904 EUR; the crowd's jaws drop.
 - Acting: Rivals: determined frowns. Crowd: shock on 1069.
 - Camera keys:
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 990 | open | [0, 2.1, -4.3] | [0, 1.55, 4] | 54 | 0.08 (punch 0.4 for 12 f) | 0 | the duel and the board, from the stage |
+| 990 | open | [0, 1.95, -2.3] | [0, 0.95, 4] | 58 | 0.06 (punch 0.3 for 12 f) | 0 | the duel and the board, from the stage |
 
 - Kicks (7 f): f1069 strength 0.8.
 - Physics & FX: none.
@@ -247,14 +247,14 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - Set: saleroom. Light: day.
 - Build: the doubter and a flat cardboard sheet 35 x 25 cm.
 - Blocking: Doubter at doubter, front view; the sheet in his right hand.
-  - doubter at [0, 3.9], front; lifts the sheet f1080-1095, waggles f1112-1130; shock, gape 0.8 from f1106.
+  - doubter at [0, 1.75], front; lifts the sheet f1080-1095, waggles f1112-1130; shock, gape 0.8 from f1106.
 - Action, against the words: f1080-1095 he lifts the sheet up beside his face ('tiền' f1106); f1106 jaw drop (gape 0.8); he waggles the sheet twice f1112-1130.
 - Acting: Doubter: disbelief, jaw dropped (on the face, never past the chin).
 - Camera keys:
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 1080 | open | [0, 1.55, 0] | [0, 1.05, 3.9] | 40 | 0.12 | 0 | medium-wide on the doubter, from the stage |
+| 1080 | open | [0, 1.5, -1.5] | [0, 0.85, 1.75] | 40 | 0.12 | 0 | medium-wide on the doubter, from the stage |
 
 - Kicks (7 f): f1081 strength 0.5.
 - Physics & FX: the sheet: kinematic in his hand.
@@ -292,14 +292,14 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - Build: the empty room (no crowd, the lots out, tags white), the expert with his loupe, the doors.
 - Blocking: Expert at expert beside the easel, front view, the loupe in his right hand at the card.
   - expert at [-1.05, -4.8], front; loupe at the card f1240-1290, shrug f1296-1312; stern -> smile_closed.
-- Action, against the words: f1240-1290 the loupe held to the card, he squints; f1296-1312 shrug (both arms up, palms out, 'lời đoán' f1301); f1305-1335 the lens turns to the doors in the x -6 wall; f1318-1330 both leaves swing in ('vào phòng' f1322), sunlight from the hall.
+- Action, against the words: f1240-1290 the loupe held to the card, he squints; f1296-1312 shrug (both arms up, palms out, 'lời đoán' f1301); f1305-1335 the lens turns to the doors in the x -6 wall; f1320-1334 both leaves swing in ('vào phòng' f1322), sunlight from the hall.
 - Acting: Expert: serious squint, then a 'who knows' shrug.
 - Camera keys:
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 1235 | open | [-2.63, 1.28, -2.131] | [-1.262, 1.127, -4.705] | 42 | 0.06 | 0 | the expert and the card, before the sale |
-| 1298 | glide 40 f | [1.2, 1.7, 0.2] | [-6, 1.4, 2.9] | 46 | 0.06 | 0 | turn to the doors as they open |
+| 1235 | open | [-0.75, 1.75, -1.4] | [-1.35, 1.5, -4.7] | 48 | 0.05 | 0 | the expert and the card, before the sale |
+| 1290 | glide 30 f | [1.2, 1.7, 0.2] | [-6, 1.4, 2.9] | 46 | 0.06 | 0 | turn to the doors as they open |
 
 - Kicks (7 f): none.
 - Physics & FX: the door leaves: hinged rotation 0 -> 80 deg f1318-1330, a small overshoot and settle.
@@ -314,15 +314,15 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - Set: saleroom. Light: day.
 - Build: the two rivals in profile across the aisle, the crowd behind, the back board.
 - Blocking: Rival A at faceA, side view facing +x; rival B at faceB, side view facing -x; the crowd at its marks, front view.
-  - rivalA at [-0.75, 1.3], side +x; paddle up f1369 and f1409 (stays); stern.
-  - rivalB at [0.75, 1.3], side -x; paddle up f1391 and f1429 (stays); stern.
+  - rivalA at [-0.62, 1.3], side +x; paddle up f1369 and f1409 (stays); stern.
+  - rivalB at [0.62, 1.3], side -x; paddle up f1391 and f1429 (stays); stern.
 - Action, against the words: f1343-1443 the board climbs 3 000 -> 11 904; paddles: A f1369, B f1391, A f1409, B f1429 (each stays up: by f1429 both are up); f1436 ('chịu thua') sweat drops fly off both brows; held to the end, both paddles up.
 - Acting: Both: gritted teeth, stubborn frowns.
 - Camera keys:
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 1340 | open | [0, 1.9, -3.6] | [0, 1.35, 4] | 52 | 0.08 | 0 | the duel in profile under the board, from the stage |
+| 1340 | open | [0, 1.85, -2.4] | [0, 0.95, 4] | 56 | 0.06 | 0 | the duel in profile under the board, from the stage |
 
 - Kicks (7 f): f1429 strength 0.3.
 - Physics & FX: sweat drops: two small arcs (g 9.8) f1436-1450.
@@ -337,17 +337,17 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 - Set: kitchen. Light: day.
 - Build: the kitchen, the counter, the plate, the cake, the flag.
 - Blocking: Boy at boy, girl at girl, front view, each with one hand on the plate's rim.
-  - boy at [-0.42, -0.62], front; hand on the rim, pulls f1490 and f1566; stern.
-  - girl at [0.42, -0.62], front; hand on the rim, pulls f1530; stern.
+  - boy at [-0.42, -0.55], front; hand on the rim, pulls f1490 and f1566; stern.
+  - girl at [0.42, -0.55], front; hand on the rim, pulls f1530; stern.
 - Action, against the words: f1460 both grab the rim; tugs (the plate slides 10 cm, 8 f each): toward the boy f1490 ('giành'), toward the girl f1530, toward the boy f1566 ('giành' f1569); the flag redraws 2 EUR at f1492, 5 EUR at f1532, 10 EUR at f1569; f1515-1550 close on the cake and flag ('miếng bánh vẫn vậy'); back wide f1555.
 - Acting: Kids: determined pouts, then glaring at each other.
 - Camera keys:
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 1452 | open | [-0, 0.97, 3.364] | [-0, 0.559, -0.546] | 44 | 0.05 | 0 | the two kids and the plate |
-| 1512 | glide 20 f | [0.05, 1.08, 0.67] | [0, 0.93, 0.05] | 34 | 0.08 | 0 | the cake: unchanged; the flag climbing |
-| 1552 | glide 18 f | [-0, 0.97, 3.364] | [-0, 0.559, -0.546] | 44 | 0.05 | 0 | back wide for the last tug |
+| 1452 | open | [-0, 0.97, 3.434] | [-0, 0.558, -0.483] | 44 | 0.05 | 0 | the two kids and the plate |
+| 1512 | glide 20 f | [0.05, 0.85, 0.67] | [0, 0.7, 0.05] | 34 | 0.08 | 0 | the cake: unchanged; the flag climbing |
+| 1552 | glide 18 f | [-0, 0.97, 3.434] | [-0, 0.558, -0.483] | 44 | 0.05 | 0 | back wide for the last tug |
 
 - Kicks (7 f): f1490 strength 0.3; f1530 strength 0.3; f1566 strength 0.3.
 - Physics & FX: the plate slides kinematically on the counter (ease in/out 8 f); the cake rides on it.
@@ -415,7 +415,7 @@ One hard cut between scenes (S07, the beret man) and one inside S04 (the 180-deg
 
 | f | move | pos | look | fov | push %/f | blur px | why |
 |---|---|---|---|---|---|---|---|
-| 1945 | open | [-2.842, 1.049, -0.067] | [-3.158, 0.838, -3.073] | 40 | 0.08 | 0 | Maxime and the box, matching the bedroom framing |
+| 1945 | open | [-2.95, 1.8, -0.7] | [-3.3, 1.2, -3] | 44 | 0.08 | 0 | Maxime and the box, matching the bedroom framing |
 
 - Kicks (7 f): f1968 strength 0.3.
 - Physics & FX: the lid: kinematic.

@@ -20,6 +20,7 @@ import { ChicagoReel, ChicagoCaptions, CHICAGO_FRAMES } from "./videos/chicago/R
 import { MesaReel, MesaCaptions, MESA_FRAMES } from "./videos/mesa/Reel";
 import { RetfordReel, RetfordCaptions, RETFORD_FRAMES } from "./videos/retford/Reel";
 import { RoushReel, RoushCaptions, ROUSH_FRAMES } from "./videos/roush/Reel";
+import { TroyesReel, TroyesCaptions, TROYES_FRAMES } from "./videos/troyes/Reel";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -61,5 +62,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RetfordCaptions" component={RetfordCaptions} durationInFrames={RETFORD_FRAMES} fps={30} width={1440} height={2560} />
     <Composition id="RoushReel" component={RoushReel} durationInFrames={ROUSH_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="RoushCaptions" component={RoushCaptions} durationInFrames={ROUSH_FRAMES} fps={30} width={1440} height={2560} />
+    <Composition id="TroyesReel" component={TroyesReel} durationInFrames={TROYES_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="TroyesCaptions" component={TroyesCaptions} durationInFrames={TROYES_FRAMES} fps={30} width={1440} height={2560} />
   </>
 );
