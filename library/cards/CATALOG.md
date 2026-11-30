@@ -71,10 +71,20 @@ Every real TCG scan we have fetched, stored once. Look here first (`python3 scri
 | chocobo_gold | MTG Final Fantasy Traveling Chocobo (Golden Chocobo, serialized /77) | fin | 551f | https://cards.scryfall.io/png/front/6/c/6ce8744a-ede3-4662-968a-360eb6639f08.png?1783906436 | chocobo |
 | chocobo_plain | MTG Final Fantasy Traveling Chocobo (regular) | fin | 210 | https://cards.scryfall.io/png/front/2/4/2462df62-fc35-47ed-9571-40452074dc6d.png?1783906576 | chocobo |
 | pika_trophy | 1997 No.1 Trainer, Official Tournament (trophy Pikachu) | jp-promo | U011 | https://cdn6966.templcdn.com/wp-content/uploads/2021/03/JP_U011Unnumbered.jpg | mudkip |
+| mtg_usea | Magic Revised Edition Underground Sea | mtg-3ed | 290 | https://cards.scryfall.io/png/front/1/f/1f35877c-e66c-4ef0-842a-f68cd233ae4b.png |  |
+| mtg_fow | Magic Alliances Force of Will | mtg-all | 28 | https://cards.scryfall.io/png/front/9/a/9a879b60-4381-447d-8a5a-8e0b6a1d49ca.png |  |
+| mtg_back | Magic card back | mtg-back | back | https://backs.scryfall.io/png/0/a/0aeebaf5-8c7d-4636-9e82-8c27447861f7.png |  |
+| mtg_darkdepths | Magic Coldsnap Dark Depths | mtg-csp | 145 | https://cards.scryfall.io/png/front/9/2/92409c3a-fb1a-4205-9fe1-0f5affc7b21d.png |  |
+| mtg_brainstorm | Magic Ice Age Brainstorm | mtg-ice | 61 | https://cards.scryfall.io/png/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.png |  |
 | mtg_bolt | Magic Alpha Lightning Bolt | mtg-lea | 161 | https://cards.scryfall.io/png/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.png?1783948684 | tcgplayer, troyes |
 | mtg_llanowar | Magic Alpha Llanowar Elves | mtg-lea | 210 | https://cards.scryfall.io/png/front/d/4/d4f1cc9e-4f99-4c26-ac1b-8ef069fa8ceb.png?1783948674 | tcgplayer, troyes |
 | mtg_serra | Magic Alpha Serra Angel | mtg-lea | 39 | https://cards.scryfall.io/png/front/f/8/f8ac5006-91bd-4803-93da-f87cf196dd2f.png?1783948710 | tcgplayer, troyes |
 | mtg_solring | Magic Alpha Sol Ring | mtg-lea | 269 | https://cards.scryfall.io/png/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.png?1783948661 | tcgplayer, troyes |
+| mtg_ponder | Magic Lorwyn Ponder | mtg-lrw | 79 | https://cards.scryfall.io/png/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.png |  |
+| mtg_hogaak | Magic Modern Horizons Hogaak, Arisen Necropolis | mtg-mh1 | 202 | https://cards.scryfall.io/png/front/0/0/0049e68d-0caf-474f-9523-dad343f1250a.png |  |
+| mtg_loam | Magic Ravnica: City of Guilds Life from the Loam | mtg-rav | 172 | https://cards.scryfall.io/png/front/7/a/7ac16d09-8bc7-407c-a757-666f4707bc90.png |  |
+| mtg_mox_diamond | Magic Stronghold Mox Diamond | mtg-sth | 138 | https://cards.scryfall.io/png/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.png |  |
+| mtg_wasteland | Magic Tempest Wasteland | mtg-tmp | 330 | https://cards.scryfall.io/png/front/9/9/99ff731b-8399-40c8-b539-ba6ba5783771.png |  |
 | chikorita | Neo Genesis Chikorita 53 | neo1 | 53 | https://images.pokemontcg.io/neo1/53.png | attic, fanatics |
 | cyndaquil | Neo Genesis Cyndaquil 56 | neo1 | 56 | https://images.pokemontcg.io/neo1/56.png | attic, fanatics |
 | mantine | Neo Genesis Mantine 64 | neo1 | 64 | https://images.pokemontcg.io/neo1/64.png | attic, fanatics |
