@@ -13,3 +13,8 @@ Composition `PallasReel` · code `src/videos/pallas/` · assets `public/pallas/`
 - The clip on phones and monitor is a drawn re-enactment; the names on the bracket are the ones reported (Pallas, Yanagi, Ito), the fourth semifinalist is blank. No card is claimed as anyone's list except the Mox Diamond; the Hogaak in S12 is Ito's reported deck.
 - Captions `mkcaptions.py` (47 phrases, longest 30). Sound `audio/pallas_audio.py` (-14.5 LUFS, TP -2.6; memes: boxing bell, Discord pings, suspicious, thud, huh, buzzer, kids cheering, camera shutter, realization).
 - Sweep fixes (three rounds): walls dull (sun moved), STOP lowered into the judge's reach, stream camera arm out of the flight path, POV camera pulled back so the slide stays in frame, thin cards drawn without ink (spikes), props in toon colours (they were near brown), lamps off the shop sign, booth camera wider, banners refitted.
+- Flicker check: `[coplanar]` 0, 0 flicker runs (280 frames). It ran just before two last fixes (S05 first key wider, the dust puff removed from the Mox).
+
+### Open
+- Seen only as stills: the card burst, the camera drops, the decks crossing, the confetti. Check them in motion.
+- Render as v1 from `story-reels-main`: `scripts/render.command PallasReel Pallas_v1`.
