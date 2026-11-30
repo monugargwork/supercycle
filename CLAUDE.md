@@ -56,6 +56,7 @@ Account skills they call: `vn-news-script` (the script), `story-reel-director` (
 
 | Reel | Composition | Video folder | Status |
 |---|---|---|---|
+| Pallas / Mox Diamond (a Magic final never played: a semifinal shuffle on video) | `PallasReel` (1700 f) | `videos/pallas-mox-diamond/` | v1 built to the 25 Nov quality bar, ready to render (30 Nov 2026) |
 | Troyes auction (Maxime sells his childhood collection at Ivoire Troyes: 94/94 lots, €85,000, the Dracaufeu at €11,904) | `TroyesReel` (2010 f) | `videos/french-auction-troyes/` | v1 built to the 25 Nov quality bar, ready to render (28 Nov 2026) |
 | Retford wall heist (drilled through a wall, a fake-plated van, six charged at Mansfield) | `RetfordReel` (2425 f) | `videos/retford-wall-heist/` | v1 built to the 25 Nov quality bar, ready to render (27 Nov 2026) |
 | Natalie Roush early Night UPC (a creator opens an unreleased box with a $2,262 buy button under it) | `RoushReel` (2330 f) | `videos/natalie-roush-upc/` | v1 built to the 25 Nov quality bar, ready to render (27 Nov 2026) |

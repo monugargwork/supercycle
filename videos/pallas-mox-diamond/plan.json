@@ -1,0 +1,2006 @@
+{
+ "fps": 30,
+ "frames": 1700,
+ "voice_end": 1666,
+ "coords": "metres, y up, ground y=0; cams/marks/objects are SET-LOCAL, world = set origin + local",
+ "titles": [
+  {
+   "f": 120,
+   "out": 152,
+   "text": "TOP 2",
+   "style": 3,
+   "from": "top"
+  },
+  {
+   "f": 199,
+   "out": 232,
+   "text": "692",
+   "style": 3,
+   "from": "top"
+  }
+ ],
+ "cards": [
+  "mtg_mox_diamond",
+  "mtg_hogaak",
+  "mtg_brainstorm",
+  "mtg_fow",
+  "mtg_usea",
+  "mtg_wasteland",
+  "mtg_ponder",
+  "mtg_loam",
+  "mtg_darkdepths",
+  "mtg_back"
+ ],
+ "card": [
+  0.105,
+  0.147,
+  0.07
+ ],
+ "hall": {
+  "room": [
+   -7.0,
+   7.0,
+   -9.0,
+   14.5
+  ],
+  "h": 6.4,
+  "stage": [
+   -5.0,
+   5.0,
+   -9.0,
+   -5.4
+  ],
+  "stage_y": 0.3,
+  "top": 0.95,
+  "tab": [
+   0.96,
+   0.7
+  ],
+  "final": [
+   0.0,
+   -6.7
+  ],
+  "fin_l": [
+   -0.78,
+   -6.78
+  ],
+  "fin_r": [
+   0.78,
+   -6.78
+  ],
+  "judge": [
+   0.0,
+   -7.14
+  ],
+  "board": [
+   0.0,
+   3.75,
+   -8.96
+  ],
+  "board_size": [
+   4.2,
+   2.9
+  ],
+  "semi": [
+   0.0,
+   -0.6
+  ],
+  "semi_l": [
+   -0.78,
+   -0.68
+  ],
+  "semi_r": [
+   0.78,
+   -0.68
+  ],
+  "cols": [
+   [
+    -1.5,
+    3.6
+   ],
+   [
+    1.5,
+    3.6
+   ],
+   [
+    -1.5,
+    5.4
+   ],
+   [
+    1.5,
+    5.4
+   ],
+   [
+    -1.5,
+    7.2
+   ],
+   [
+    1.5,
+    7.2
+   ],
+   [
+    4.4,
+    0.6
+   ],
+   [
+    -4.4,
+    -0.4
+   ],
+   [
+    4.4,
+    8.4
+   ],
+   [
+    -4.5,
+    12.2
+   ]
+  ],
+  "doubt_t": [
+   4.4,
+   4.5
+  ],
+  "doubter": [
+   4.4,
+   4.0
+  ],
+  "nerv_t": [
+   -1.5,
+   9.2
+  ],
+  "nervous": [
+   -1.5,
+   8.7
+  ],
+  "last_t": [
+   1.5,
+   9.2
+  ],
+  "last": [
+   1.5,
+   8.7
+  ],
+  "booth": [
+   -4.9,
+   3.2
+  ],
+  "mon": [
+   -4.9,
+   2.2,
+   3.3
+  ],
+  "mon_size": [
+   1.5,
+   0.94
+  ],
+  "desk": [
+   -4.9,
+   4.5
+  ],
+  "hj": [
+   -4.9,
+   4.0
+  ],
+  "j1": [
+   -5.75,
+   3.9
+  ],
+  "j2": [
+   -4.05,
+   3.9
+  ]
+ },
+ "plaza": {
+  "w": [
+   [
+    -0.42,
+    0.2
+   ],
+   [
+    0.62,
+    -0.5
+   ],
+   [
+    -1.25,
+    -1.9
+   ],
+   [
+    1.25,
+    -2.9
+   ]
+  ],
+  "pov": [
+   0.0,
+   1.42,
+   3.0
+  ]
+ },
+ "shop": {
+  "room": [
+   -3.0,
+   3.0,
+   -2.6,
+   5.5
+  ],
+  "h": 3.0,
+  "table": [
+   0.0,
+   0.0
+  ],
+  "a": [
+   -0.78,
+   -0.08
+  ],
+  "b": [
+   0.78,
+   -0.08
+  ]
+ },
+ "sets": {
+  "hall": {
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "axes": "the stage along the back wall z -9 faces +z; windows and vendor stalls in the x walls",
+   "light": "day",
+   "sun": [
+    -150,
+    50
+   ],
+   "open_sides": "+z",
+   "objects": [
+    {
+     "id": "room",
+     "build": "new: a bright convention hall: honey parquet with a red aisle carpet, cream walls over a sky-blue dado, tall windows with sky and clouds in both side walls, a white ceiling with trusses and hanging red / blue / yellow banners, vendor stalls with shelves of product boxes along the walls",
+     "pos": [
+      0,
+      3.2,
+      2.75
+     ],
+     "size": [
+      14,
+      6.4,
+      23.5
+     ]
+    },
+    {
+     "id": "stage",
+     "build": "new: oak stage 0.3 m with a red skirt and gold edge; red drapes and card posters (real scans) either side of the board",
+     "pos": [
+      0,
+      0.15,
+      -7.2
+     ],
+     "size": [
+      10,
+      0.3,
+      3.6
+     ]
+    },
+    {
+     "id": "board",
+     "build": "new: the bracket board: a blue panel in a gold frame on a live canvas: 8 -> 4 -> 2 -> champion plates",
+     "pos": [
+      0.0,
+      3.75,
+      -8.96
+     ],
+     "size": [
+      4.2,
+      2.9,
+      0.05
+     ]
+    },
+    {
+     "id": "final",
+     "build": "new: bar-height match table: white top, coloured playmat with two zones, pedestal; two nameplates",
+     "pos": [
+      0,
+      0.77,
+      -6.7
+     ],
+     "size": [
+      0.96,
+      0.95,
+      0.7
+     ]
+    },
+    {
+     "id": "semi",
+     "build": "the same table on the floor, a stream camera on an arm above it",
+     "pos": [
+      0,
+      0.47,
+      -0.6
+     ],
+     "size": [
+      0.96,
+      0.95,
+      0.7
+     ]
+    },
+    {
+     "id": "booth",
+     "build": "new: judge booth: a black-and-white striped backdrop, a red counter, a wall monitor with the clip on a live canvas",
+     "pos": [
+      -4.9,
+      1.3,
+      3.2
+     ],
+     "size": [
+      3.0,
+      2.9,
+      0.1
+     ]
+    }
+   ],
+   "marks": {
+    "pallas": [
+     -0.78,
+     -0.68
+    ],
+    "opp": [
+     0.78,
+     -0.68
+    ],
+    "ito": [
+     0.78,
+     -6.78
+    ],
+    "judge": [
+     0.0,
+     -7.14
+    ],
+    "hj": [
+     -4.9,
+     4.0
+    ],
+    "doubter": [
+     4.4,
+     4.0
+    ],
+    "nervous": [
+     -1.5,
+     8.7
+    ],
+    "last": [
+     1.5,
+     8.7
+    ]
+   }
+  },
+  "plaza": {
+   "origin": [
+    300,
+    0,
+    0
+   ],
+   "axes": "the hall facade at z -9 faces +z",
+   "light": "day",
+   "sun": [
+    -145,
+    46
+   ],
+   "open_sides": "+z",
+   "objects": [
+    {
+     "id": "facade",
+     "build": "new: the hall's glass facade with a red canopy EXPO HALL, banners, trees, planters, pavers, a food kiosk, town blocks behind, sky with clouds",
+     "pos": [
+      0,
+      4,
+      -9
+     ],
+     "size": [
+      20,
+      8,
+      1
+     ]
+    }
+   ],
+   "marks": {
+    "w1": [
+     -0.42,
+     0.2
+    ],
+    "w2": [
+     0.62,
+     -0.5
+    ],
+    "w3": [
+     -1.25,
+     -1.9
+    ],
+    "w4": [
+     1.25,
+     -2.9
+    ]
+   }
+  },
+  "shop": {
+   "origin": [
+    600,
+    0,
+    0
+   ],
+   "axes": "two friends at a bar table facing each other along x; shelves on the back wall",
+   "light": "day",
+   "sun": [
+    -150,
+    48
+   ],
+   "open_sides": "+z",
+   "objects": [
+    {
+     "id": "shop",
+     "build": "new: a warm card shop: wood floor, yellow walls, full shelves, posters, a counter, pendant lamps",
+     "pos": [
+      0,
+      1.5,
+      1.4
+     ],
+     "size": [
+      6,
+      3,
+      8
+     ]
+    },
+    {
+     "id": "table",
+     "build": "the same bar-height table, green mat",
+     "pos": [
+      0,
+      0.47,
+      0
+     ],
+     "size": [
+      0.96,
+      0.95,
+      0.7
+     ]
+    }
+   ],
+   "marks": {
+    "a": [
+     -0.78,
+     -0.08
+    ],
+    "b": [
+     0.78,
+     -0.08
+    ]
+   }
+  }
+ },
+ "cast": {
+  "pallas": {
+   "look": [
+    "bright blue hoodie",
+    "dark hair"
+   ],
+   "items": [
+    "the opponent's deck"
+   ],
+   "views": [
+    "front"
+   ]
+  },
+  "opp": {
+   "look": [
+    "yellow tee",
+    "brown hair"
+   ],
+   "items": [
+    "the drawn card"
+   ],
+   "views": [
+    "front"
+   ]
+  },
+  "ito": {
+   "look": [
+    "red jacket",
+    "black hair"
+   ],
+   "items": [
+    "trophy"
+   ],
+   "views": [
+    "front"
+   ]
+  },
+  "judge": {
+   "look": [
+    "white shirt, black tie, cap"
+   ],
+   "items": [
+    "STOP block",
+    "red card DQ",
+    "rubber stamp"
+   ],
+   "views": [
+    "front",
+    "side"
+   ]
+  },
+  "doubter": {
+   "look": [
+    "orange tee",
+    "green cap"
+   ],
+   "items": [
+    "half a deck"
+   ],
+   "views": [
+    "front"
+   ]
+  },
+  "friends": {
+   "look": [
+    "green tee / pink tee"
+   ],
+   "items": [
+    "their decks"
+   ],
+   "views": [
+    "front"
+   ]
+  },
+  "crowd": {
+   "look": [
+    "twenty players in bright shirts"
+   ],
+   "items": [
+    "decks"
+   ],
+   "views": [
+    "front"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "S01",
+   "f": [
+    0,
+    65
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": true,
+   "vo": "Một trận chung kết Magic suýt nữa không được chơi.",
+   "gloss": "A Magic final that was almost never played.",
+   "spine": 1,
+   "viewer": "The judge slams a red STOP block on the final table: both decks burst and real cards scatter.",
+   "in": {
+    "type": "open on the act"
+   },
+   "out": {
+    "type": "glide"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f0-32 the judge holds the STOP block over his head; f36-41 slam on 'khong' (f41); at f41 24 sleeved cards burst up from the two decks (rigid bodies), fall, bounce and settle on table and stage; both finalists jump back with shock.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 0,
+     "pos": [
+      0.0,
+      2.35,
+      -1.75
+     ],
+     "look": [
+      0.0,
+      1.72,
+      -6.7
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0006,
+     "blur": 0,
+     "why": "hook: the two finalists either side, the judge behind with STOP raised, the board on top"
+    }
+   ],
+   "kicks": [
+    [
+     41,
+     1.0
+    ]
+   ],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "judge head",
+     "p": [
+      0.0,
+      2.0,
+      -7.14
+     ],
+     "f": [
+      0,
+      64
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "pallas head",
+     "p": [
+      -0.78,
+      2.0,
+      -6.78
+     ],
+     "f": [
+      0,
+      64
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "ito head",
+     "p": [
+      0.78,
+      2.0,
+      -6.78
+     ],
+     "f": [
+      0,
+      64
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "cannon-es bake: 24 card boxes 105x147x4 mm, 6 g, upward 1.6-3.0 m/s, linear damping 0.35, static table, stage and STOP block",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "cards stay where they settled; STOP stays on the table"
+  },
+  {
+   "id": "S02",
+   "f": [
+    65,
+    249
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Brian Pallas, người Ý, đã lọt vào top 2 của giải Legacy lớn nhất châu Á năm nay, với 692 người chơi.",
+   "gloss": "Brian Pallas of Italy reached the top two of Asia's biggest Legacy event this year, 692 players.",
+   "spine": 2,
+   "viewer": "Pallas under the bracket board as the plates light up to the top two; pull back over a full hall.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f77 he nods and lifts a fist; f104-118 the four semifinal plates, f122 the two finalist plates light red (TOP 2); f160-210 the lens flies back down the aisle; f199 title 692.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 65,
+     "pos": [
+      -0.55,
+      2.0,
+      -3.2
+     ],
+     "look": [
+      -0.6,
+      1.5,
+      -6.78
+     ],
+     "fov": 42,
+     "roll": 0,
+     "push": 0.0005,
+     "blur": 0,
+     "why": "Pallas, medium: his nameplate in front"
+    },
+    {
+     "f": 98,
+     "pos": [
+      0.0,
+      2.5,
+      -1.5
+     ],
+     "look": [
+      0.0,
+      2.72,
+      -8.0
+     ],
+     "fov": 54,
+     "roll": 0,
+     "push": 0.0005,
+     "blur": 0,
+     "why": "crane to the board: 8 -> 4 -> 2, Pallas below",
+     "glide": 26
+    },
+    {
+     "f": 160,
+     "pos": [
+      0.0,
+      4.7,
+      13.6
+     ],
+     "look": [
+      0.0,
+      2.3,
+      -6.0
+     ],
+     "fov": 50,
+     "roll": 0,
+     "push": 0.0004,
+     "blur": 0,
+     "why": "pull back over the whole hall: rows of standing players",
+     "glide": 50
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "pallas head",
+     "p": [
+      -0.78,
+      2.0,
+      -6.78
+     ],
+     "f": [
+      92,
+      100
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "board",
+     "p": [
+      0.0,
+      3.75,
+      -8.96
+     ],
+     "f": [
+      128,
+      248
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S03",
+   "f": [
+    249,
+    361
+   ],
+   "set": "plaza",
+   "light": "day",
+   "hero": false,
+   "vo": "Nhưng trước khi vào chung kết, đoạn video từ vòng bán kết bắt đầu lan truyền.",
+   "gloss": "But before the final, a video from the semifinal starts to spread.",
+   "spine": 3,
+   "viewer": "Four people outside: phones come up one after another, every face changes; then one phone's screen from its owner's eyes.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "through-object",
+    "note": "into the phone screen"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f255-270 w1 raises the phone, w2 f276, w3 f292, w4 f306; each face goes to shock as it arrives; POV f320: the views counter climbs on 'lan truyen' f341.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 249,
+     "pos": [
+      0.1,
+      2.0,
+      6.2
+     ],
+     "look": [
+      0.0,
+      1.55,
+      -1.0
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0008,
+     "blur": 0,
+     "why": "the plaza, wide, four watchers stacked in depth"
+    },
+    {
+     "f": 320,
+     "pos": [
+      0.0,
+      1.62,
+      3.0
+     ],
+     "look": [
+      0.0,
+      1.36,
+      2.2
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0,
+     "blur": 0,
+     "why": "POV: the owner's own phone, the clip playing",
+     "cut": true
+    },
+    {
+     "f": 344,
+     "pos": [
+      0.0,
+      1.475,
+      2.66
+     ],
+     "look": [
+      0.0,
+      1.425,
+      2.5
+     ],
+     "fov": 40,
+     "roll": 0,
+     "push": 0.0,
+     "blur": 0,
+     "why": "into the screen",
+     "glide": 18
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "w1 head",
+     "p": [
+      -0.42,
+      1.7,
+      0.2
+     ],
+     "f": [
+      252,
+      318
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "w2 head",
+     "p": [
+      0.62,
+      1.7,
+      -0.5
+     ],
+     "f": [
+      252,
+      318
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S04",
+   "f": [
+    361,
+    419
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Người ta thấy anh đang xào bài của đối thủ.",
+   "gloss": "People see him shuffling his opponent's deck.",
+   "spine": 3,
+   "viewer": "The semifinal table from the stream camera's height: he shuffles the red deck; the opponent waits.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "glide"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "Two overhand cycles: f366-392, f392-418.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 361,
+     "pos": [
+      0.0,
+      3.0,
+      3.9
+     ],
+     "look": [
+      0.0,
+      1.3,
+      -0.6
+     ],
+     "fov": 44,
+     "roll": 0,
+     "push": 0.0008,
+     "blur": 0,
+     "why": "the stream angle: both players, the deck between them"
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "pallas head",
+     "p": [
+      -0.78,
+      1.7,
+      -0.68
+     ],
+     "f": [
+      365,
+      418
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "opp head",
+     "p": [
+      0.78,
+      1.7,
+      -0.68
+     ],
+     "f": [
+      365,
+      418
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S05",
+   "f": [
+    419,
+    595
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": true,
+   "vo": "Và có vẻ như anh đã cố ý đẩy một lá Mox Diamond lên đầu bộ bài, khiến đối thủ phải rút đúng lá chết.",
+   "gloss": "And it seems he deliberately pushed a Mox Diamond to the top of the deck, so the opponent drew exactly a dead card.",
+   "spine": 3,
+   "viewer": "Through his eyes: the bottom card is a Mox Diamond; it slides up over the deck to the top. The opponent, across the table, draws it.",
+   "in": {
+    "type": "glide"
+   },
+   "out": {
+    "type": "cut"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f445-455 the deck stands on its edge, its bottom card (Mox Diamond) facing Pallas; f486-520 the Mox slides up, over the edge and down behind to the top; f522-532 the deck is laid flat; f543-558 the opponent's hand takes the top card, f558-568 he looks, f570-575 he lays it face up: dead. His face falls.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 419,
+     "pos": [
+      0.0,
+      2.15,
+      4.1
+     ],
+     "look": [
+      0.0,
+      1.27,
+      -0.6
+     ],
+     "fov": 42,
+     "roll": 0,
+     "push": 0.0006,
+     "blur": 0,
+     "why": "down to table level",
+     "glide": 22
+    },
+    {
+     "f": 445,
+     "pos": [
+      -0.86,
+      1.4,
+      -0.6
+     ],
+     "look": [
+      0.2,
+      1.22,
+      -0.6
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0,
+     "blur": 0,
+     "why": "POV Pallas: the deck's bottom card faces him, the opponent beyond can't see it",
+     "cut": true
+    },
+    {
+     "f": 460,
+     "pos": [
+      -0.79,
+      1.345,
+      -0.6
+     ],
+     "look": [
+      -0.35,
+      1.325,
+      -0.6
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0,
+     "blur": 0,
+     "why": "the Mox Diamond fills half the frame",
+     "glide": 18
+    },
+    {
+     "f": 524,
+     "pos": [
+      -1.35,
+      1.86,
+      -0.62
+     ],
+     "look": [
+      0.7,
+      1.12,
+      -0.64
+     ],
+     "fov": 42,
+     "roll": 0,
+     "push": 0.0006,
+     "blur": 0,
+     "why": "back up: the opponent draws",
+     "glide": 20
+    },
+    {
+     "f": 568,
+     "pos": [
+      -1.12,
+      1.78,
+      -0.62
+     ],
+     "look": [
+      0.4,
+      1.2,
+      -0.66
+     ],
+     "fov": 43,
+     "roll": 0,
+     "push": 0.0008,
+     "blur": 0,
+     "why": "the dead card and his face",
+     "glide": 20
+    }
+   ],
+   "kicks": [
+    [
+     575,
+     0.5
+    ]
+   ],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "mox",
+     "p": [
+      -0.36,
+      1.24,
+      -0.6
+     ],
+     "f": [
+      470,
+      500
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "opp head",
+     "p": [
+      0.78,
+      1.7,
+      -0.68
+     ],
+     "f": [
+      548,
+      594
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "Mox Diamond face up on the mat",
+   "sun": [
+    118,
+    50
+   ]
+  },
+  {
+   "id": "S06",
+   "f": [
+    595,
+    681
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "“Khoan, xào bài đối thủ mà cũng làm được chuyện đó à?”",
+   "gloss": "Wait, you can do that while shuffling someone's deck?",
+   "spine": 4,
+   "viewer": "A player at another table, his deck cut in two in mid air, jaw dropped.",
+   "in": {
+    "type": "cut"
+   },
+   "out": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f600-640 he shuffles slower and slower; f647 freezes with the top half in the air, jaw drop; the half deck drops back with a thud f656.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 595,
+     "pos": [
+      4.4,
+      1.95,
+      8.0
+     ],
+     "look": [
+      4.4,
+      1.35,
+      4.2
+     ],
+     "fov": 40,
+     "roll": 0,
+     "push": 0.0012,
+     "blur": 0,
+     "why": "the doubter behind his table, medium-wide"
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "doubter head",
+     "p": [
+      4.4,
+      1.7,
+      4.0
+     ],
+     "f": [
+      597,
+      680
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S07",
+   "f": [
+    681,
+    811
+   ],
+   "set": "shop",
+   "light": "day",
+   "hero": false,
+   "vo": "Bạn thấy đấy, trong Magic, hai bên thường xào bài cho nhau để đảm bảo công bằng.",
+   "gloss": "You see, in Magic both sides shuffle each other's deck to keep it fair.",
+   "spine": 4,
+   "viewer": "A cosy shop: two friends push their decks across, shuffle the other's, push them back.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "hold",
+    "note": "locked frame"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f716-735 the decks cross; f742-780 both shuffle; f785-796 the decks slide home; smiles.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 681,
+     "pos": [
+      0.0,
+      2.45,
+      5.2
+     ],
+     "look": [
+      0.0,
+      1.16,
+      -0.08
+     ],
+     "fov": 42,
+     "roll": 0,
+     "push": 0.0004,
+     "blur": 0,
+     "why": "locked two-shot: both friends, the mat, shelves behind"
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "a head",
+     "p": [
+      -0.78,
+      1.7,
+      -0.08
+     ],
+     "f": [
+      685,
+      810
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "b head",
+     "p": [
+      0.78,
+      1.7,
+      -0.08
+     ],
+     "f": [
+      685,
+      810
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S08",
+   "f": [
+    811,
+    929
+   ],
+   "set": "shop",
+   "light": "day",
+   "hero": false,
+   "vo": "Nhưng khi bạn vừa xào vừa “nhìn trộm” và sắp xếp, thì đó không còn là xào bài nữa.",
+   "gloss": "But when you peek and arrange while you shuffle, it is no longer shuffling.",
+   "spine": 4,
+   "viewer": "The same frame: one friend tips the deck up, peeks and slides a card; the other's smile drops.",
+   "in": {
+    "type": "hold"
+   },
+   "out": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f816-836 A takes B's deck and shuffles; f840-846 it stands up, face to A; f862-884 a card slides over the top; B's face: smile -> stern f862 -> shock f886; A freezes f891 with nervous grin.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 811,
+     "pos": [
+      0.0,
+      2.45,
+      5.2
+     ],
+     "look": [
+      0.0,
+      1.16,
+      -0.08
+     ],
+     "fov": 42,
+     "roll": 0,
+     "push": 0.0003,
+     "blur": 0,
+     "why": "the same locked frame"
+    },
+    {
+     "f": 838,
+     "pos": [
+      0.1,
+      2.25,
+      5.0
+     ],
+     "look": [
+      0.0,
+      1.22,
+      -0.05
+     ],
+     "fov": 41,
+     "roll": 0,
+     "push": 0.0005,
+     "blur": 0,
+     "why": "push in on the peek and the other's face",
+     "glide": 36
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "a head",
+     "p": [
+      -0.78,
+      1.7,
+      -0.08
+     ],
+     "f": [
+      815,
+      925
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "b head",
+     "p": [
+      0.78,
+      1.7,
+      -0.08
+     ],
+     "f": [
+      815,
+      925
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S09",
+   "f": [
+    929,
+    968
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Đó là gian lận.",
+   "gloss": "That is cheating.",
+   "spine": 4,
+   "viewer": "A judge brings a big rubber stamp down on the check sheet: GIAN LAN in red.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "glide"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f929-940 the stamp is raised; contact f945; lifts f952: red GIAN LAN (Vietnamese letters on the sheet).",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 929,
+     "pos": [
+      -4.9,
+      2.0,
+      6.6
+     ],
+     "look": [
+      -4.9,
+      1.12,
+      4.3
+     ],
+     "fov": 44,
+     "roll": 0,
+     "push": 0.0012,
+     "blur": 0,
+     "why": "the judge behind the booth counter, the sheet in front"
+    }
+   ],
+   "kicks": [
+    [
+     945,
+     0.8
+    ]
+   ],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "hj head",
+     "p": [
+      -4.9,
+      1.7,
+      4.0
+     ],
+     "f": [
+      930,
+      967
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S10",
+   "f": [
+    968,
+    1064
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Ban tổ chức xem lại video, rồi tuyên bố Pallas bị loại.",
+   "gloss": "The organisers rewatch the video, then declare Pallas out.",
+   "spine": 5,
+   "viewer": "Judges under the monitor: the clip plays, pauses; the head judge raises a red DQ card.",
+   "in": {
+    "type": "glide"
+   },
+   "out": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f980-1008 the clip plays; f1010 it pauses with a red ring; f1027-1038 the head judge raises a red card, DQ; f1040 buzzer, the monitor turns red.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 968,
+     "pos": [
+      -4.9,
+      2.2,
+      9.0
+     ],
+     "look": [
+      -4.9,
+      1.66,
+      3.9
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0007,
+     "blur": 0,
+     "why": "monitor on top, the judges below it",
+     "glide": 24
+    }
+   ],
+   "kicks": [
+    [
+     1040,
+     0.5
+    ]
+   ],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "monitor",
+     "p": [
+      -4.9,
+      2.2,
+      3.3
+     ],
+     "f": [
+      992,
+      1063
+     ],
+     "nofeet": true
+    },
+    {
+     "n": "hj head",
+     "p": [
+      -4.9,
+      1.7,
+      4.0
+     ],
+     "f": [
+      992,
+      1063
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S11",
+   "f": [
+    1064,
+    1227
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Nhà vô địch được trao cho Shusaku Ito của Nhật Bản, dù trận chung kết chưa từng diễn ra.",
+   "gloss": "The title goes to Shusaku Ito of Japan, though the final never happened.",
+   "spine": 5,
+   "viewer": "Ito lifts the trophy in confetti under the board; then the empty side of the table, and his glance at it.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "glide"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f1070-1080 the trophy goes up; confetti f1078 on; f1140-1165 he lowers it to his chest, f1168 looks at the empty place; one last confetti flake lands on the fallen PALLAS nameplate.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 1064,
+     "pos": [
+      0.45,
+      2.35,
+      -2.3
+     ],
+     "look": [
+      0.45,
+      2.25,
+      -6.8
+     ],
+     "fov": 48,
+     "roll": 0,
+     "push": 0.0006,
+     "blur": 0,
+     "why": "Ito, the trophy, the board with the DQ plate"
+    },
+    {
+     "f": 1140,
+     "pos": [
+      0.22,
+      2.3,
+      -1.3
+     ],
+     "look": [
+      0.16,
+      1.55,
+      -6.7
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0005,
+     "blur": 0,
+     "why": "widen to the empty side of the table",
+     "glide": 34
+    }
+   ],
+   "kicks": [
+    [
+     1080,
+     0.5
+    ]
+   ],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "ito head",
+     "p": [
+      0.78,
+      2.0,
+      -6.78
+     ],
+     "f": [
+      1066,
+      1226
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S12",
+   "f": [
+    1227,
+    1342
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Một giải đấu lớn kết thúc không phải bằng lá bài, mà bằng một đoạn video.",
+   "gloss": "A big tournament ended not with a card, but with a video.",
+   "spine": 6,
+   "viewer": "The table top: a Hogaak and the Mox lie face up; a phone is laid over them, the clip looping.",
+   "in": {
+    "type": "glide"
+   },
+   "out": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f1300-1312 an arm lays the phone, screen up, over the two cards; the clip loops, REPLAY.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 1227,
+     "pos": [
+      0.0,
+      1.95,
+      -5.95
+     ],
+     "look": [
+      0.0,
+      1.26,
+      -6.56
+     ],
+     "fov": 38,
+     "roll": 0,
+     "push": 0.001,
+     "blur": 0,
+     "why": "over the table edge, looking down at the cards",
+     "glide": 30
+    }
+   ],
+   "kicks": [
+    [
+     1312,
+     0.4
+    ]
+   ],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "cards",
+     "p": [
+      0,
+      1.25,
+      -6.55
+     ],
+     "f": [
+      1262,
+      1341
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S13",
+   "f": [
+    1342,
+    1487
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": false,
+   "vo": "Người ta bắt đầu hỏi: liệu cách xào bài hiện tại còn an toàn không, khi mọi thứ đều bị ghi hình?",
+   "gloss": "People begin to ask: is today's shuffling still safe when everything is filmed?",
+   "spine": 6,
+   "viewer": "Locked frame: one player shuffles; cameras drop from the ceiling, 1, 3, 7, every lens on him.",
+   "in": {
+    "type": "dissolve",
+    "n": 6
+   },
+   "out": {
+    "type": "glide"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f1354-1430 he shuffles; cameras drop f1378, f1422, f1435, f1445, f1453, f1460, f1470, each bounces and turns to him; f1462 sweat, nervous face; f1472 he stops.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 1342,
+     "pos": [
+      -1.5,
+      2.15,
+      13.6
+     ],
+     "look": [
+      -1.5,
+      1.75,
+      8.7
+     ],
+     "fov": 46,
+     "roll": 0,
+     "push": 0.0005,
+     "blur": 0,
+     "why": "locked: the nervous player behind his table, headroom for the cameras"
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "nervous head",
+     "p": [
+      -1.5,
+      1.7,
+      8.7
+     ],
+     "f": [
+      1345,
+      1486
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  },
+  {
+   "id": "S14",
+   "f": [
+    1487,
+    1700
+   ],
+   "set": "hall",
+   "light": "day",
+   "hero": true,
+   "vo": "Và nếu một người đã chơi đến vòng bán kết mà vẫn làm vậy, thì còn bao nhiêu người khác đang làm điều tương tự mà chưa bị phát hiện?",
+   "gloss": "If someone who reached the semifinal still did it, how many others are doing the same, not yet caught?",
+   "spine": 6,
+   "viewer": "A crane over the whole shuffling hall: sly glances one by one; then the last man slides a card to the top and winks.",
+   "in": {
+    "type": "glide"
+   },
+   "out": {
+    "type": "end"
+   },
+   "build": "as the set",
+   "blocking": "at the plan marks",
+   "action": "f1499-1620 the hall shuffles; f1562-1622 eyes slide sideways one after another; f1634-1652 the last man's card slides over the top; f1660 he looks into the lens, f1668 wink, grin held to f1700.",
+   "acting": "clear faces, one pose per beat",
+   "cams": [
+    {
+     "f": 1487,
+     "pos": [
+      0.0,
+      4.9,
+      14.1
+     ],
+     "look": [
+      0.0,
+      1.0,
+      4.6
+     ],
+     "fov": 60,
+     "roll": 0,
+     "push": 0.0006,
+     "blur": 0,
+     "why": "crane up: all the tables shuffling",
+     "glide": 44
+    },
+    {
+     "f": 1596,
+     "pos": [
+      1.5,
+      2.0,
+      12.6
+     ],
+     "look": [
+      1.5,
+      1.45,
+      8.7
+     ],
+     "fov": 42,
+     "roll": 0,
+     "push": 0.0008,
+     "blur": 0,
+     "why": "down to the last man",
+     "glide": 40
+    }
+   ],
+   "kicks": [],
+   "marks": [
+    {
+     "who": "see blocking",
+     "at": [
+      0,
+      0
+     ],
+     "view": "front",
+     "pose": "see action",
+     "expr": "see acting"
+    }
+   ],
+   "subjects": [
+    {
+     "n": "last head",
+     "p": [
+      1.5,
+      1.7,
+      8.7
+     ],
+     "f": [
+      1640,
+      1699
+     ],
+     "nofeet": true
+    }
+   ],
+   "physics": "kinematic props carried by the line ends",
+   "light_mood": "bright day",
+   "sound": "see audio/pallas_audio.py",
+   "after": "unchanged"
+  }
+ ]
+}
